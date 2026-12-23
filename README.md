@@ -13,6 +13,10 @@ order it happened and what to check next. I ran it against 269 recordings of rea
 
 ### Cloud
 
+**[nhi-threat-detection](https://github.com/abdiqanicusman9/nhi-threat-detection)** ([sample report](https://abdiqanicusman9.github.io/nhi-threat-detection/))<br>
+Finds the accounts that don't belong to people: keys, pipelines, apps and AI agents. Scores how dangerous each one is and
+explains why, including the ones that can quietly become admin. Python, FastAPI and PostgreSQL, tested on simulated logs.
+
 **[cloud-identity-threat-detection](https://github.com/abdiqanicusman9/cloud-identity-threat-detection)** ([sample report](https://abdiqanicusman9.github.io/cloud-identity-threat-detection/))<br>
 Learns how each person and service account normally behaves in AWS and Azure, then flags stolen sessions, impossible
 travel and people giving themselves admin. Tested on simulated logs, including the attacks it misses.
