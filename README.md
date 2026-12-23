@@ -1,29 +1,42 @@
-# Hi, I'm Abdikani 👋
+# Abdikani Osman
 
-**Aspiring SOC Analyst** focused on blue team work: detection engineering, alert triage, phishing analysis and Windows forensics.
+I'm working towards a SOC analyst role. Most of what I know about detection and forensics I've
+learned by building small tools and then testing where they fail, and those tools are what you'll find here.
 
-I build tools that do what analysts do every day: turn raw logs and emails into evidence, detections and incident timelines.
+## Projects
 
-## 🔎 Projects
+### Windows forensics
 
-| Project | What it does | Built with |
-|---|---|---|
-| [**ez-triage**](https://github.com/abdiqanicusman9/ez-triage) · [live demo](https://abdiqanicusman9.github.io/ez-triage/) | DFIR triage: turns Eric Zimmerman tool output into an ATT&CK-mapped incident report. 85 unit-tested detections, validated on 269 real attack recordings (69% detected, 0 medium+ false positives on a real workstation) | Python, Sigma-style YAML, EZ Tools |
-| [**cloud-identity-threat-detection**](https://github.com/abdiqanicusman9/cloud-identity-threat-detection) · [live demo](https://abdiqanicusman9.github.io/cloud-identity-threat-detection/) | Learns how each person and service account behaves across AWS and Azure, then links token theft, impossible travel, privilege escalation and data access into scored incidents. 19 detections, 83% of 700 simulated attacks caught on months not used for tuning | Python, CloudTrail, Entra ID, MITRE ATT&CK |
-| [**cloud-detection-lab**](https://github.com/abdiqanicusman9/cloud-detection-lab) · [live demo](https://abdiqanicusman9.github.io/cloud-detection-lab/) | Mini SIEM: 24 Sigma-style detection rules mapped to MITRE ATT&CK across Windows, Linux and AWS CloudTrail logs, with an HTML case-log dashboard | Python, Sigma, MITRE ATT&CK |
-| [**phishing-email-analyzer**](https://github.com/abdiqanicusman9/phishing-email-analyzer) | CLI that analyzes `.eml` files for phishing: spoofed headers, SPF/DKIM/DMARC results, deceptive links and risky attachments | Python |
-| [**ai-soc-analyst**](https://github.com/abdiqanicusman9/ai-soc-analyst) · [live demo](https://abdiqanicusman9.github.io/ai-soc-analyst/) | Correlates SIEM alerts into incidents and triages them with an LLM, with prompt-injection guardrails | Python, Claude API |
+**[ez-triage](https://github.com/abdiqanicusman9/ez-triage)** ([sample report](https://abdiqanicusman9.github.io/ez-triage/))<br>
+Eric Zimmerman's tools give you thousands of rows of CSV. This reads them and tells you what looks wrong, in what
+order it happened and what to check next. I ran it against 269 recordings of real attacks and it picked up 186.
 
-## 🛠️ Skills & tools
+### Cloud
 
-- **Detection & SIEM:** Sigma rules, MITRE ATT&CK mapping, Windows Security/System event logs (4624, 4625, 4672, 7045)
-- **Email security:** header analysis, SPF / DKIM / DMARC, link and attachment triage
-- **Windows forensics:** Eric Zimmerman's tools (EvtxECmd, PECmd, LECmd, Timeline Explorer), Prefetch, LNK files
-- **Network:** Wireshark, PCAP analysis
-- **Automation:** Python, PowerShell, Git, GitHub Actions (CI on every project)
+**[cloud-identity-threat-detection](https://github.com/abdiqanicusman9/cloud-identity-threat-detection)** ([sample report](https://abdiqanicusman9.github.io/cloud-identity-threat-detection/))<br>
+Learns how each person and service account normally behaves in AWS and Azure, then flags stolen sessions, impossible
+travel and people giving themselves admin. Tested on simulated logs, including the attacks it misses.
 
-## 📫 Contact
+**[cloud-detection-lab](https://github.com/abdiqanicusman9/cloud-detection-lab)** ([sample report](https://abdiqanicusman9.github.io/cloud-detection-lab/))<br>
+A small SIEM with 24 rules for Windows, Linux and AWS logs, and one attack that crosses all three.
 
-Open to **SOC Analyst / Blue Team** roles and internships.
+### Email and alert triage
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdikani-osman-abdalla-abdalla-98b250342)
+**[phishing-email-analyzer](https://github.com/abdiqanicusman9/phishing-email-analyzer)**<br>
+Give it a saved email and it checks the sender, SPF/DKIM/DMARC, links and attachments, then scores it out of 100.
+
+**[ai-soc-analyst](https://github.com/abdiqanicusman9/ai-soc-analyst)** ([sample queue](https://abdiqanicusman9.github.io/ai-soc-analyst/))<br>
+Groups SIEM alerts into incidents and has a language model write the first triage. The interesting part was stopping
+attackers from talking to the model through the logs.
+
+## What I work with
+
+- Detection: Sigma-style rules, MITRE ATT&CK, Windows event logs, CloudTrail, Entra ID logs
+- Forensics: EvtxECmd, PECmd, LECmd, Timeline Explorer
+- Email and network: header analysis, SPF/DKIM/DMARC, Wireshark
+- Code: Python, PowerShell, Git, GitHub Actions
+
+## Contact
+
+I'm open to SOC analyst and blue team jobs or internships. The best way to reach me is
+[LinkedIn](https://www.linkedin.com/in/abdikani-osman-abdalla-abdalla-98b250342).
