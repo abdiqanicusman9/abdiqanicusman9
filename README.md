@@ -5,6 +5,12 @@ learned by building small tools and then testing where they fail, and those tool
 
 ## Projects
 
+### Network
+
+**[bgp-hijack-watch](https://github.com/abdiqanicusman9/bgp-hijack-watch)** ([watch the replays](https://abdiqanicusman9.github.io/bgp-hijack-watch/))<br>
+Finds networks that announce internet addresses belonging to someone else, live or in old records. I tested it on 17 real
+cases, from YouTube in 2008 to crypto thefts in 2022. The first version caught two of seven it hadn't seen, the final one four of five.
+
 ### Windows forensics
 
 **[ez-triage](https://github.com/abdiqanicusman9/ez-triage)** ([sample report](https://abdiqanicusman9.github.io/ez-triage/))<br>
