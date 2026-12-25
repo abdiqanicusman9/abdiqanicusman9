@@ -11,6 +11,11 @@ learned by building small tools and then testing where they fail, and those tool
 Finds networks that announce internet addresses belonging to someone else, live or in old records. I tested it on 17 real
 cases, from YouTube in 2008 to crypto thefts in 2022. The first version caught two of seven it hadn't seen, the final one four of five.
 
+**[fake-site-spotter](https://github.com/abdiqanicusman9/fake-site-spotter)** ([real or fake? try it](https://abdiqanicusman9.github.io/fake-site-spotter/))<br>
+Reads the public logs of new website certificates and picks out names that imitate a known company, with the reason for
+every alarm. It caught 91 of 103 confirmed fakes of the brands it watches. In six recorded hours, 21 of the 22 confirmed
+alarms came before the site was on Poland's official warning list, some by days.
+
 ### Windows forensics
 
 **[ez-triage](https://github.com/abdiqanicusman9/ez-triage)** ([sample report](https://abdiqanicusman9.github.io/ez-triage/))<br>
