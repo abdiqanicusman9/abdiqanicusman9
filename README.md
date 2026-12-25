@@ -16,6 +16,10 @@ Reads the public logs of new website certificates and picks out names that imita
 every alarm. It caught 91 of 103 confirmed fakes of the brands it watches. In six recorded hours, 21 of the 22 confirmed
 alarms came before the site was on Poland's official warning list, some by days.
 
+**[scan-rewind](https://github.com/abdiqanicusman9/scan-rewind)** ([watch a replay](https://abdiqanicusman9.github.io/scan-rewind/))<br>
+Reads a Wireshark recording of a port scan and works out what the scanner knows now: open ports, service versions, even the
+Nmap command. I checked it against Nmap's own reports of random scans. The first round missed 11 of 79, the last two none of 120.
+
 ### Windows forensics
 
 **[ez-triage](https://github.com/abdiqanicusman9/ez-triage)** ([sample report](https://abdiqanicusman9.github.io/ez-triage/))<br>
