@@ -30,7 +30,7 @@ Nmap command. I checked it against Nmap's own reports of random scans. The first
 Eric Zimmerman's tools give you thousands of rows of CSV. This reads them and tells you what looks wrong, in what
 order it happened and what to check next. I ran it against 269 recordings of real attacks and it picked up 186.
 
-**[keylog-detector](https://github.com/abdiqanicusman9/keylog-detector)**<br>
+**[keylog-detector](https://github.com/abdiqanicusman9/keylog-detector)** ([sample report](https://abdiqanicusman9.github.io/keylog-detector/))<br>
 Finds programs on Windows that can quietly read the keyboard. It reads each program's import table and the
 places things start by themselves, then flags the ones that can capture keys, turn them into letters and send
 them out, with a reason for each. Pure Python, no dependencies; honest that a well-hidden one can still slip past.
