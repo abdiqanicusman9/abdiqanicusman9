@@ -24,6 +24,11 @@ alarms came before the site was on Poland's official warning list, some by days.
 Reads a Wireshark recording of a port scan and works out what the scanner knows now: open ports, service versions, even the
 Nmap command. I checked it against Nmap's own reports of random scans. The first round missed 11 of 79, the last two none of 120.
 
+**[hospital-apt-forecast](https://github.com/abdiqanicusman9/hospital-apt-forecast)** ([replay an attack](https://abdiqanicusman9.github.io/hospital-apt-forecast/))<br>
+An attacker hides in a hospital network for weeks. This reads the logs and predicts where they will be a week from now. In 30
+simulated hospitals it had never seen, it warned before the data theft in 22 of 22 cases, without a false alarm. It also works
+out the best reaction, and shows which common rules wrongly accuse the night shift.
+
 ### Windows
 
 **[ez-triage](https://github.com/abdiqanicusman9/ez-triage)** ([sample report](https://abdiqanicusman9.github.io/ez-triage/))<br>
@@ -34,6 +39,12 @@ order it happened and what to check next. I ran it against 269 recordings of rea
 Finds programs on Windows that can quietly read the keyboard. It reads each program's import table and the
 places things start by themselves, then flags the ones that can capture keys, turn them into letters and send
 them out, with a reason for each. Pure Python, no dependencies; honest that a well-hidden one can still slip past.
+
+### Malware and code review
+
+**[static-analysis-casebook](https://github.com/abdiqanicusman9/static-analysis-casebook)**<br>
+Two cases, from the first look to the fix. A packed Windows trojan: what it can do, and YARA and Sigma rules to find it. And a
+PHP login that let anybody in as admin: I attacked it in 11 ways, 10 worked, and after the repair none does.
 
 ### Cloud
 
